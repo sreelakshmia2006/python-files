@@ -1,0 +1,11 @@
+Month,Region,Product,Sales,Profit,Quantity
+Jan,South,Laptop,45000,9000,15
+Feb,North,Mobile,38000,7000,20
+Mar,South,Tablet,25000,4000,12
+Apr,East,Laptop,52000,11000,18
+May,West,Mobile,31000,5500,16
+Jun,South,Laptop,60000,13000,22
+Jul,North,Tablet,28000,4500,14
+Aug,East,Mobile,42000,8000,19
+Sep,West,Laptop,55000,12000,21
+Oct,South,Mobile,35000,6000,17
